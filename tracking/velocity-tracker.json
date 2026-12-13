@@ -1,14 +1,14 @@
 {
-  "examDate": "1970-01-01",
-  "sessions": 0,
-  "sessionHistory": [],
   "accuracyTrend": [],
+  "examDate": "2026-11-17",
   "projections": {
     "coverageAtExamDate": null,
-    "rolling7DayAccuracy": null,
     "readiness": null,
-    "riskLevel": null,
     "recommendedDailyMinutes": null,
-    "recommendedQuestionsPerDay": null
-  }
+    "recommendedQuestionsPerDay": null,
+    "riskLevel": null,
+    "rolling7DayAccuracy": null
+  },
+  "sessionHistory": [],
+  "sessions": 0
 }

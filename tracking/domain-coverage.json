@@ -1,1 +1,55 @@
-{"version": "0.0.0", "domains": {}}
+{
+  "domains": {
+    "D1": {
+      "lastStudied": null,
+      "name": "Design Secure Architectures",
+      "quizAccuracy": null,
+      "topicIds": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "topicsStudied": 0,
+      "weight": 0.3
+    },
+    "D2": {
+      "lastStudied": null,
+      "name": "Design Resilient Architectures",
+      "quizAccuracy": null,
+      "topicIds": [
+        "2.1",
+        "2.2"
+      ],
+      "topicsStudied": 0,
+      "weight": 0.26
+    },
+    "D3": {
+      "lastStudied": null,
+      "name": "Design High-Performing Architectures",
+      "quizAccuracy": null,
+      "topicIds": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5"
+      ],
+      "topicsStudied": 0,
+      "weight": 0.24
+    },
+    "D4": {
+      "lastStudied": null,
+      "name": "Design Cost-Optimized Architectures",
+      "quizAccuracy": null,
+      "topicIds": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "topicsStudied": 0,
+      "weight": 0.2
+    }
+  },
+  "version": "SAA-C03"
+}

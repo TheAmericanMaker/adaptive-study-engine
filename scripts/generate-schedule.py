@@ -146,12 +146,21 @@ def main() -> int:
 
     lines.append("## Source material")
     lines.append("")
-    lines.append(
-        f"Quiz questions cite sections from "
-        f"`{objectives['sourceRepo']}` "
-        f"(submodule at `external/source-repo/`). "
-        f"Per-section markdown lives under `resources/source-content/`."
-    )
+    source_repo = objectives.get("sourceRepo")
+    if source_repo:
+        lines.append(
+            f"Quiz questions cite sections from "
+            f"`{source_repo}` "
+            f"(submodule at `external/source-repo/`). "
+            f"Per-section markdown lives under `resources/source-content/`."
+        )
+    else:
+        lines.append(
+            "_No `sourceRepo` declared in `resources/objectives.yaml`._ "
+            "Quiz questions must cite an indexed source section, so grounded "
+            "questions cannot be generated until a source repo is added at "
+            "`external/source-repo/` and `scripts/build-index.py` is run."
+        )
     lines.append("")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
